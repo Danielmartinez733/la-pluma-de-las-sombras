@@ -1,3 +1,8 @@
+---
+title: La Pluma de las Sombras
+---
+
+<link rel="stylesheet" href="assets/style.css">
 # 🖋️ La Pluma de las Sombras
 
 **Mundos nacidos en la oscuridad.**  
